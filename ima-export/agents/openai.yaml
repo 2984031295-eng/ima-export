@@ -1,0 +1,4 @@
+interface:
+  display_name: "ima 知识库一键导出助手"
+  short_description: "连接自己的腾讯 ima 账号，按名称或编号批量导出知识库文件至本地"
+  default_prompt: "使用 $ima-export 列出我的 ima 知识库，让我选择要导出的内容。"
